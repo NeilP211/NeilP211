@@ -36,11 +36,3 @@
 | **[duckgym](https://github.com/NeilP211/duckgym)** | **RL environment** for SQL data agents on **DuckDB** over 5 real public datasets: **12,606** generated tasks, each checked by reference SQL, a second correct query and a plain-Python oracle. Five graders from loose to strict; the strict ones re-run the answer on **hidden database copies**, so **none of 11 scripted cheats scores**. Ships a **GRPO** trainer (LoRA on MLX). | `Python` `DuckDB` `RL` `GRPO` `MLX` |
 | **[slipstream](https://github.com/NeilP211/slipstream)** | **LLM inference engine** written from scratch for Apple silicon on **MLX**: its own transformer forward pass, a **paged KV cache** read by **Metal kernels**, continuous batching, prefix caching, **speculative decoding** and an OpenAI-compatible streaming server. Served the same requests in **43% less memory** than mlx-lm. | `Python` `MLX` `Metal` `LLM inference` |
 | **[cachetrace](https://github.com/NeilP211/cachetrace)** | Pre-registered measurement study of **KV cache** reuse in LLM agent workloads, built only from public agent trajectories. Hosted caches served **99.2%** of reusable tokens when the agent marks cache breakpoints vs **85.7%** when it does not; the cache simulator matched **mlx-lm** and **slipstream** on all **1,960** calls. | `Python` `KV cache` `Simulation` `LLM agents` |
-
----
-
-<div align="center">
-
-**[LinkedIn](https://linkedin.com/in/neil-patel-735132281/)** &nbsp;·&nbsp; **[Email](mailto:ndpatel@unc.edu)** &nbsp;·&nbsp; **[GitHub](https://github.com/NeilP211)**
-
-</div>
