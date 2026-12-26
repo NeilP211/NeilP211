@@ -2,7 +2,7 @@
 
 # Neil Patel
 
-**Full-stack/AI Products**
+**ML Systems & Evals**
 
 ![UNC Chapel Hill](https://img.shields.io/badge/UNC%20Chapel%20Hill-30363D?style=flat-square)
 &nbsp;·&nbsp;
